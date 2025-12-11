@@ -1,0 +1,7 @@
+thegamezone.infinityfree.me
+
+Liam Kenrick Alonso
+
+Esta es mi página web, se llama GameZone y es una tienda para comprar videojuegos.
+
+Cada juego se muestra en una tarjeta con su imagen, nombre y precio, y para entrar al PHP de compra solo hay que pulsar el botón “Comprar” de cualquier juego. También hay una tabla centrada con los juegos, sus estrellas y la fecha de lanzamiento, y se han usado distintos tipos de selectores y pseudoelementos según lo que pedían.

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="Gamezone" content="juegos">
+    <meta name="Liam Kenrick" content="Liam Kenrick">    
+    <title>GameZone</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f4f4f4;
+        }
+
+        header {
+            background: #1e1e1e;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #333;
+            display: flex;
+            justify-content: center;
+            padding: 10px 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ff4c4c;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        .games-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .game-card {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+            text-align: center;
+        }
+
+        .game-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .price {
+            font-weight: bold;
+        }
+
+        .comprar {
+            background: #ff4c4c;
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            margin-top: 8px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* ✅ TABLA CENTRADA */
+        table {
+            width: 80%;
+            margin: 40px auto;
+            border-collapse: collapse;
+            background: white;
+        }
+
+        th, td {
+            border: 2px solid black;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background: #222;
+            color: white;
+        }
+        .game-card::after {
+        content: "🎮";
+        display: block;
+        margin-top: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>GameZone</h1>
+    <p>Tu tienda de videojuegos favorita</p>
+</header>
+
+<nav>
+    <a href="#tabla">Tabla</a>
+</nav>
+
+<main>
+
+<h2>Lista de Juegos</h2>
+
+<div class="games-container">
+
+    <div class="game-card">
+        <img src="img/minecraft.jpg">
+        <h3>Minecraft</h3>
+        <p class="price">20€</p>
+        <button class="comprar" onclick="location.href='formularui.php?juego=Minecraft'" alt ="gamezone"> Comprar</button>
+    </div>
+
+    <div class="game-card">
+        <img src="img/gta.jpg">
+        <h3>GTA V</h3>
+        <p class="price">12€</p>
+        <button class="comprar" onclick="location.href='formularui.php?juego=GTA%20V'" alt ="gamezone">Comprar</button>
+    </div>
+
+    <div class="game-card">
+        <img src="img/fc26.jpg">
+        <h3>FC26</h3>
+        <p class="price">25€</p>
+        <button class="comprar" onclick="location.href='formularui.php?juego=FC26'" alt ="gamezone">Comprar</button>
+    </div>
+
+    <div class="game-card">
+        <img src="img/callofduty.jpg">
+        <h3>Call of Duty Black OPS III</h3>
+        <p class="price">30€</p>
+        <button class="comprar" onclick="location.href='formularui.php?juego=Call%20of%20Duty%20Black%20OPS%20III'" alt ="gamezone">Comprar</button>
+    </div>
+
+    <div class="game-card">
+        <img src="img/spiderman.jpg">
+        <h3>Spiderman</h3>
+        <p class="price">14€</p>
+        <button class="comprar" onclick="location.href='formularui.php?juego=Spiderman'" alt ="gamezone">Comprar</button>
+    </div>
+
+    <div class="game-card">
+        <img src="img/milesmorales.jpg">
+        <h3>Miles Morales</h3>
+        <p class="price">22€</p>
+        <button class="comprar" onclick="location.href='formularui.php?juego=Miles%20Morales'" alt ="gamezone">Comprar</button>
+    </div>
+
+    <div class="game-card">
+        <img src="img/reddeadredemption.jpg">
+        <h3>Red Dead Redemption 2</h3>
+        <p class="price">28€</p>
+        <button class="comprar" onclick="location.href='formularui.php?juego=Red%20Dead%20Redemption%202'" alt ="gamezone">Comprar</button>
+    </div>
+
+    <div class="game-card">
+        <img src="img/eldenring.jpg">
+        <h3>Elden Ring</h3>
+        <p class="price">35€</p>
+        <button class="comprar" onclick="location.href='formularui.php?juego=Elden%20Ring'" alt ="gamezone">Comprar</button>
+    </div>
+
+    <div class="game-card">
+        <img src="img/hogwartslegacy.jpg">
+        <h3>Hogwarts Legacy</h3>
+        <p class="price">29€</p>
+        <button class="comprar" onclick="location.href='formularui.php?juego=Hogwarts%20Legacy'" alt ="gamezone">Comprar</button>
+    </div>
+
+    <div class="game-card">
+        <img src="img/starwars.jpg">
+        <h3>Star Wars Jedi: Survivor</h3>
+        <p class="price">26€</p>
+        <button class="comprar" onclick="location.href='formularui.php?juego=Star%20Wars%20Jedi%3A%20Survivor'" alt ="gamezone">Comprar</button>
+    </div>
+
+</div>
+
+<!-- ✅ TABLA -->
+<h2 id="tabla" style="text-align:center; margin-top:50px;">Tabla de Juegos</h2>
+
+<table id="tablaJuegos">
+    <thead>
+        <tr>
+            <th>Juego</th>
+            <th>Estrellas</th>
+            <th>Fecha de Lanzamiento</th>
+        </tr>
+    </thead>
+    <tbody></tbody>
+</table>
+
+</main>
+
+<script>
+const juegos = [
+  { nombre: "Minecraft", estrellas: "⭐⭐⭐⭐⭐", fecha: "18/11/2011" },
+  { nombre: "GTA FC26", estrellas: "⭐⭐⭐⭐", fecha: "Por confirmar" },
+  { nombre: "Call of Duty", estrellas: "⭐⭐⭐⭐", fecha: "29/10/2003" },
+  { nombre: "Spider-Man", estrellas: "⭐⭐⭐⭐⭐", fecha: "07/09/2018" },
+  { nombre: "Miles Morales", estrellas: "⭐⭐⭐⭐⭐", fecha: "12/11/2020" },
+  { nombre: "Red Dead Redemption 2", estrellas: "⭐⭐⭐⭐⭐", fecha: "26/10/2018" },
+  { nombre: "Elden Ring", estrellas: "⭐⭐⭐⭐⭐", fecha: "25/02/2022" },
+  { nombre: "Hogwarts Legacy", estrellas: "⭐⭐⭐⭐", fecha: "10/02/2023" },
+  { nombre: "Star Wars Jedi: Survivor", estrellas: "⭐⭐⭐⭐", fecha: "28/04/2023" }
+];
+
+const tbody = document.querySelector("#tablaJuegos tbody");
+
+juegos.forEach(juego => {
+  const fila = document.createElement("tr");
+  fila.innerHTML = `<td>${juego.nombre}</td><td>${juego.estrellas}</td><td>${juego.fecha}</td>`;
+  tbody.appendChild(fila);
+});
+
+
+</script>
+<footer>
+    <p>© 2025 GameZone - Todos los derechos reservados</p>
+</footer>
+</body>
+</html>
